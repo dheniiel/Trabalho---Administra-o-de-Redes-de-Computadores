@@ -200,4 +200,4 @@ sudo mount -a
 
 ---
 
-📁 **Drive do projeto:** [Google Drive do projeto](https://drive.google.com/drive/folders/1JDSm7Y0Smk4_3r9Mo8TPH4J9Z3tG7yjq?usp=drive_link)
+📁 [Google Drive do projeto](https://drive.google.com/drive/folders/1JDSm7Y0Smk4_3r9Mo8TPH4J9Z3tG7yjq?usp=drive_link)
